@@ -1,58 +1,55 @@
 {
+    "plugins\/clink\/core\/class\/clink.class.php": {
+        "Fermer": "Fechar"
+    },
+    "plugins\/clink\/desktop\/js\/clink.js": {
+        "Afficher": "Display",
+        "Dashboard": "Painel de instrumentos",
+        "Design": "Projeto",
+        "Desktop": "Área de Trabalho",
+        "Défaut": "Falha",
+        "Fenêtre courante": "Janela atual",
+        "Filtre interface": "Filtro de interface",
+        "Filtre page": "Filtro de página",
+        "Filtre utilisateur": "Filtro de usuário",
+        "Mobile": "Móvel",
+        "Modale": "Modal",
+        "Mode": "Modo",
+        "Nom": "Nome",
+        "Nouvel onglet": "Nova aba",
+        "Panel": "Painel",
+        "Tester": "Teste",
+        "Tous": "Tudo",
+        "Toute": "Qualquer",
+        "Type": "Tipo",
+        "URL": "URL ",
+        "Vue": "Vista"
+    },
     "plugins\/clink\/desktop\/modal\/iframe.clink.php": {
         "401 - Accès non autorisé": "401 - Acesso não autorizado"
     },
     "plugins\/clink\/desktop\/php\/clink.php": {
         "401 - Accès non autorisé": "401 - Acesso não autorizado",
-        "Gestion": "Gestão",
+        "Activer": "Ativar",
         "Ajouter": "Adicionar",
-        "Mes clinks": "Meus clinks",
-        "Rechercher": "Pesquisa",
+        "Ajouter une commande": "Adicionar comando",
+        "Aucun": "Nemhum",
+        "Catégorie": "Categoria",
+        "Commandes": "Comandos",
         "Configuration avancée": "Configuração avançada",
         "Dupliquer": "Duplicar",
-        "Sauvegarder": "Salvar",
-        "Supprimer": "Remover",
         "Equipement": "Equipamento",
-        "Commandes": "Comandos",
+        "Gestion": "Gestão",
+        "Mes clinks": "Meus clinks",
+        "Nom": "Nome",
         "Nom de l'équipement": "Nome de equipamentos",
         "Nom de l'équipement virtuel": "Nome do dispositivo virtual",
         "Objet parent": "Objeto pai",
-        "Aucun": "Nemhum",
-        "Catégorie": "Categoria",
-        "Activer": "Ativar",
-        "Visible": "Visivél",
-        "Ajouter une commande": "Adicionar comando",
-        "Nom": "Nome",
+        "Options": "Opções",
         "Paramètres": "Configurações",
-        "Options": "Opções"
-    },
-    "plugins\/clink\/desktop\/js\/clink.js": {
-        "Mode": "Modo",
-        "Modale": "Modal",
-        "Fenêtre courante": "Janela atual",
-        "Nouvel onglet": "Nova aba",
-        "Type": "Tipo",
-        "Vue": "Vista",
-        "Design": "Projeto",
-        "Panel": "Painel",
-        "Dashboard": "Painel de instrumentos",
-        "URL": "URL ",
-        "Nom": "Nome",
-        "Filtre utilisateur": "Filtro de usuário",
-        "Tous": "Tudo",
-        "Filtre page": "Filtro de página",
-        "Toute": "Qualquer",
-        "Filtre interface": "Filtro de interface",
-        "Desktop": "Área de Trabalho",
-        "Mobile": "Móvel",
-        "Afficher": "Display",
-        "Tester": "Teste",
-        "Défaut": "Falha"
-    },
-    "plugins\/clink\/core\/class\/clink.class.php": {
-        "Fermer": "Fechar"
-    },
-    "info.json": {
-        "Ce plugin permet la gestion de liens et d’évènements directement sur l’interface Jeedom. Vous pourrez, par exemple, créer une commande qui ouvre une modale (fenêtre de dialogue) avec une vue contenant vos caméras. Cela permet lorsque quelqu’un sonne chez vous d’afficher la caméra de l’entrée sur votre Jeedom.": "Este plugin permite o gerenciamento de links e eventos diretamente na interface do Jeedom. Você pode, por exemplo, criar um comando que abre um modal (janela de diálogo) com uma visão contendo suas câmeras. Isso permite que quando alguém tocar a campainha, a câmera de entrada do seu Jeedom seja exibida"
+        "Rechercher": "Pesquisa",
+        "Sauvegarder": "Salvar",
+        "Supprimer": "Remover",
+        "Visible": "Visivél"
     }
 }
