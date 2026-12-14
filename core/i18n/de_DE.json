@@ -1,58 +1,55 @@
 {
+    "plugins\/clink\/core\/class\/clink.class.php": {
+        "Fermer": "Schließen"
+    },
+    "plugins\/clink\/desktop\/js\/clink.js": {
+        "Afficher": "Anzeige",
+        "Dashboard": "Armaturenbrett",
+        "Design": "Design",
+        "Desktop": "Desktop",
+        "Défaut": "Standard",
+        "Fenêtre courante": "Aktuelles Fenster",
+        "Filtre interface": "Schnittstellenfilter",
+        "Filtre page": "Seitenfilter",
+        "Filtre utilisateur": "Benutzerfilter",
+        "Mobile": "Handy",
+        "Modale": "Modal",
+        "Mode": "Modus",
+        "Nom": "Name",
+        "Nouvel onglet": "Neue Registerkarte",
+        "Panel": "Platte",
+        "Tester": "Test",
+        "Tous": "Alle",
+        "Toute": "Beliebig",
+        "Type": "Typ",
+        "URL": "URLs",
+        "Vue": "Ansicht"
+    },
     "plugins\/clink\/desktop\/modal\/iframe.clink.php": {
         "401 - Accès non autorisé": "401 - Nicht autorisierter Zugriff"
     },
     "plugins\/clink\/desktop\/php\/clink.php": {
         "401 - Accès non autorisé": "401 - Nicht autorisierter Zugriff",
-        "Gestion": "Verwaltung",
+        "Activer": "Aktivieren",
         "Ajouter": "Hinzufügen",
-        "Mes clinks": "Mein Klirren",
-        "Rechercher": "Suchen nach",
+        "Ajouter une commande": "Kommando hinzufügen",
+        "Aucun": "Ohne",
+        "Catégorie": "Kategorie",
+        "Commandes": "Befehle",
         "Configuration avancée": "Erweiterte Konfiguration",
         "Dupliquer": "Duplikat",
-        "Sauvegarder": "Speichern",
-        "Supprimer": "Löschen",
         "Equipement": "Gerät",
-        "Commandes": "Befehle",
+        "Gestion": "Verwaltung",
+        "Mes clinks": "Mein Klirren",
+        "Nom": "Name",
         "Nom de l'équipement": "Name der Ausrüstung",
         "Nom de l'équipement virtuel": "Name des virtuellen Geräts",
         "Objet parent": "Übergeordnetes Objekt",
-        "Aucun": "Ohne",
-        "Catégorie": "Kategorie",
-        "Activer": "Aktivieren",
-        "Visible": "Sichtbar",
-        "Ajouter une commande": "Kommando hinzufügen",
-        "Nom": "Name",
+        "Options": "Optionen",
         "Paramètres": "Einstellungen",
-        "Options": "Optionen"
-    },
-    "plugins\/clink\/desktop\/js\/clink.js": {
-        "Mode": "Modus",
-        "Modale": "Modal",
-        "Fenêtre courante": "Aktuelles Fenster",
-        "Nouvel onglet": "Neue Registerkarte",
-        "Type": "Typ",
-        "Vue": "Ansicht",
-        "Design": "Design",
-        "Panel": "Platte",
-        "Dashboard": "Armaturenbrett",
-        "URL": "URLs",
-        "Nom": "Name",
-        "Filtre utilisateur": "Benutzerfilter",
-        "Tous": "Alle",
-        "Filtre page": "Seitenfilter",
-        "Toute": "Beliebig",
-        "Filtre interface": "Schnittstellenfilter",
-        "Desktop": "Desktop",
-        "Mobile": "Handy",
-        "Afficher": "Anzeige",
-        "Tester": "Test",
-        "Défaut": "Standard"
-    },
-    "plugins\/clink\/core\/class\/clink.class.php": {
-        "Fermer": "Schließen"
-    },
-    "info.json": {
-        "Ce plugin permet la gestion de liens et d’évènements directement sur l’interface Jeedom. Vous pourrez, par exemple, créer une commande qui ouvre une modale (fenêtre de dialogue) avec une vue contenant vos caméras. Cela permet lorsque quelqu’un sonne chez vous d’afficher la caméra de l’entrée sur votre Jeedom.": "Dieses Plugin ermöglicht die Verwaltung von Links und Ereignissen direkt auf der Jeedom-Oberfläche. Sie können beispielsweise einen Befehl erstellen, der ein Modal (Dialogfenster) mit einer Ansicht öffnet, die Ihre Kameras enthält. Dies ermöglicht es, wenn jemand an Ihrer Tür klingelt, die Eingangskamera auf Ihrem Jeedom anzuzeigen"
+        "Rechercher": "Suchen nach",
+        "Sauvegarder": "Speichern",
+        "Supprimer": "Löschen",
+        "Visible": "Sichtbar"
     }
 }

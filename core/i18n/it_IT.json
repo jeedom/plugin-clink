@@ -1,58 +1,55 @@
 {
+    "plugins\/clink\/core\/class\/clink.class.php": {
+        "Fermer": "Chiudere"
+    },
+    "plugins\/clink\/desktop\/js\/clink.js": {
+        "Afficher": "Mostra",
+        "Dashboard": "Cruscotto",
+        "Design": "Disegno",
+        "Desktop": "Desktop",
+        "Défaut": "Predefinito",
+        "Fenêtre courante": "Fenêtre courante",
+        "Filtre interface": "Filtre interface",
+        "Filtre page": "Filtre page",
+        "Filtre utilisateur": "Filtre utilisateur",
+        "Mobile": "Mobile",
+        "Modale": "Modale",
+        "Mode": "Modalità",
+        "Nom": "Nome",
+        "Nouvel onglet": "Nouvel onglet",
+        "Panel": "Pannello",
+        "Tester": "Prova",
+        "Tous": "Tutti",
+        "Toute": "Toute",
+        "Type": "Tipo",
+        "URL": "URL",
+        "Vue": "Visione"
+    },
     "plugins\/clink\/desktop\/modal\/iframe.clink.php": {
         "401 - Accès non autorisé": "401 - Accesso non autorizzato"
     },
     "plugins\/clink\/desktop\/php\/clink.php": {
         "401 - Accès non autorisé": "401 - Accesso non autorizzato",
-        "Gestion": "Gestione",
+        "Activer": "Attivare",
         "Ajouter": "Aggiungi",
-        "Mes clinks": "Mes clinks",
-        "Rechercher": "Ricercare",
+        "Ajouter une commande": "Aggiungi un comando",
+        "Aucun": "Nessuno",
+        "Catégorie": "Categoria",
+        "Commandes": "Comandi",
         "Configuration avancée": "Configurazione avanzata",
         "Dupliquer": "Duplicato",
-        "Sauvegarder": "Salva",
-        "Supprimer": "Rimuovere",
         "Equipement": "Dispositivo",
-        "Commandes": "Comandi",
+        "Gestion": "Gestione",
+        "Mes clinks": "Mes clinks",
+        "Nom": "Nome",
         "Nom de l'équipement": "Nome dispositivo",
         "Nom de l'équipement virtuel": "Nom de l'équipement virtuel",
         "Objet parent": "Oggetto padre",
-        "Aucun": "Nessuno",
-        "Catégorie": "Categoria",
-        "Activer": "Attivare",
-        "Visible": "Visibile",
-        "Ajouter une commande": "Aggiungi un comando",
-        "Nom": "Nome",
+        "Options": "Opzioni",
         "Paramètres": "Impostazioni",
-        "Options": "Opzioni"
-    },
-    "plugins\/clink\/desktop\/js\/clink.js": {
-        "Mode": "Modalità",
-        "Modale": "Modale",
-        "Fenêtre courante": "Fenêtre courante",
-        "Nouvel onglet": "Nouvel onglet",
-        "Type": "Tipo",
-        "Vue": "Visione",
-        "Design": "Disegno",
-        "Panel": "Pannello",
-        "Dashboard": "Cruscotto",
-        "URL": "URL",
-        "Nom": "Nome",
-        "Filtre utilisateur": "Filtre utilisateur",
-        "Tous": "Tutti",
-        "Filtre page": "Filtre page",
-        "Toute": "Toute",
-        "Filtre interface": "Filtre interface",
-        "Desktop": "Desktop",
-        "Mobile": "Mobile",
-        "Afficher": "Mostra",
-        "Tester": "Prova",
-        "Défaut": "Predefinito"
-    },
-    "plugins\/clink\/core\/class\/clink.class.php": {
-        "Fermer": "Chiudere"
-    },
-    "info.json": {
-        "Ce plugin permet la gestion de liens et d’évènements directement sur l’interface Jeedom. Vous pourrez, par exemple, créer une commande qui ouvre une modale (fenêtre de dialogue) avec une vue contenant vos caméras. Cela permet lorsque quelqu’un sonne chez vous d’afficher la caméra de l’entrée sur votre Jeedom.": "Ce plugin permet la gestion de liens et d’évènements directement sur l’interface Jeedom. Vous pourrez, par exemple, créer une commande qui ouvre une modale (fenêtre de dialogue) avec une vue contenant vos caméras. Cela permet lorsque quelqu’un sonne chez vous d’afficher la caméra de l’entrée sur votre Jeedom"
+        "Rechercher": "Ricercare",
+        "Sauvegarder": "Salva",
+        "Supprimer": "Rimuovere",
+        "Visible": "Visibile"
     }
 }
